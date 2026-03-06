@@ -234,41 +234,7 @@ TOP_K_RERANK = 5
 
 **IMPORTANT**: This AI assistant is for informational and educational purposes only. It does NOT replace professional medical advice, diagnosis, or treatment. Always consult qualified healthcare providers for medical decisions.
 
-## 🤝 Contributing
 
-Contributions are welcome! Please:
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
-
-## 📄 License
-
-This project is for educational purposes. Consult legal requirements for medical AI applications in your jurisdiction.
-
-## 🐛 Troubleshooting
-
-### Issue: "Failed to initialize agents"
-- **Solution**: Check `.env` file configuration
-- Ensure Ollama is running (if using local LLM)
-- Verify Groq API key (if using Groq)
-
-### Issue: "No documents found in knowledge base"
-- **Solution**: Run `python data_ingestion.py` first
-
-### Issue: "Vision model not loading"
-- **Solution**: Check internet connection for HuggingFace downloads
-- Model will download on first use (~500MB)
-
-### Issue: "ChromaDB errors"
-- **Solution**: Delete `./chroma_db` folder and re-run ingestion
-
-## 📞 Support
-
-For issues and questions:
-- Open a GitHub issue
-- Check documentation
-- Review configuration settings
 
 ## 🎯 Roadmap
 
